@@ -121,7 +121,7 @@ def startQuickSort():
 root = Tk()
 root.geometry("800x600")
 root.title("Array Visualizer - Internet Explorer")
-root.resizable(True,True)
+root.resizable(False,False)
 
 canvas = Canvas(root, width=600, height=580, bg="white")
 canvas.pack(side=LEFT, padx=10, pady=10)
