@@ -11,6 +11,6 @@
 
 Simple array visualizer, with sorts!
 
-*_Has no license, use it any way!_*
+**_Has no license, use it any way!_**
 
-In future, *I'll make redesign!*
+In future, **I'll make redesign!**
